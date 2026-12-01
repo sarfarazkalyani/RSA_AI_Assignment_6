@@ -31,7 +31,7 @@ In this comparison, the fully parallel run finished **6.5 seconds sooner**, taki
 
 ![Baseline terminal output](evidence/baseline-terminal.png)
 
-- [Baseline HTML report](playwright-report-baseline/index.html)
+- [Baseline HTML report](https://sarfarazkalyani.github.io/RSA_AI_Assignment_6/playwright-report-baseline/index.html)
 
 ### Run 2 — Fully parallel on
 
@@ -39,4 +39,4 @@ In this comparison, the fully parallel run finished **6.5 seconds sooner**, taki
 
 ![Fully parallel terminal output](evidence/fully-parallel-terminal.png)
 
-- [Fully parallel HTML report](playwright-report-fully-parallel/index.html)
+- [Fully parallel HTML report](https://sarfarazkalyani.github.io/RSA_AI_Assignment_6/playwright-report-fully-parallel/index.html)
